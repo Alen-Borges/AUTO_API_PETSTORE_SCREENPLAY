@@ -1,0 +1,191 @@
+Initialized native services in: /home/ale/.gradle/native
+Initialized jansi services in: /home/ale/.gradle/native
+The client will now receive all logging from the daemon (pid: 122712). The daemon log file: /home/ale/.gradle/daemon/9.0.0/daemon-122712.out.log
+Starting 2nd build in daemon [uptime: 52.637 secs, performance: 98%, GC rate: 0.00/s, heap usage: 0% of 512 MiB, non-heap usage: 18% of 384 MiB]
+Using 8 worker leases.
+Now considering [/home/ale/Desktop/semana5/repos/AUTO_API_PETSTORE_SCREENPLAY] as hierarchies to watch
+Watching the file system is configured to be enabled if available
+File system watching is active
+Starting Build
+Settings evaluated using settings file '/home/ale/Desktop/semana5/repos/AUTO_API_PETSTORE_SCREENPLAY/settings.gradle'.
+Projects loaded. Root project using build file '/home/ale/Desktop/semana5/repos/AUTO_API_PETSTORE_SCREENPLAY/build.gradle'.
+Included projects: [root project 'AUTO_API_PETSTORE_SCREENPLAY']
+
+> Configure project :
+Evaluating root project 'AUTO_API_PETSTORE_SCREENPLAY' using build file '/home/ale/Desktop/semana5/repos/AUTO_API_PETSTORE_SCREENPLAY/build.gradle'.
+Resolved plugin [id: 'java']
+Resolved plugin [id: 'net.serenity-bdd.serenity-gradle-plugin', version: '4.0.12']
+All projects evaluated.
+Task name matched 'test'
+Selected primary task 'test' from project :
+Tasks to be executed: [task ':compileJava', task ':processResources', task ':classes', task ':compileTestJava', task ':processTestResources', task ':testClasses', task ':test', task ':aggregate']
+Tasks that were excluded: []
+Resolve mutations for :compileJava (Thread[#130,Execution worker,5,main]) started.
+:compileJava (Thread[#130,Execution worker,5,main]) started.
+
+> Task :compileJava NO-SOURCE
+Skipping task ':compileJava' as it has no source files and no previous output files.
+Resolve mutations for :processResources (Thread[#130,Execution worker,5,main]) started.
+:processResources (Thread[#130,Execution worker,5,main]) started.
+
+> Task :processResources NO-SOURCE
+Skipping task ':processResources' as it has no source files and no previous output files.
+Resolve mutations for :classes (Thread[#129,included builds,5,main]) started.
+:classes (Thread[#129,included builds,5,main]) started.
+
+> Task :classes UP-TO-DATE
+Skipping task ':classes' as it has no actions.
+Resolve mutations for :compileTestJava (Thread[#129,included builds,5,main]) started.
+:compileTestJava (Thread[#129,included builds,5,main]) started.
+
+> Task :compileTestJava
+Caching disabled for task ':compileTestJava' because:
+  Build cache is disabled
+Task ':compileTestJava' is not up-to-date because:
+  Input property 'stableSources' file /home/ale/Desktop/semana5/repos/AUTO_API_PETSTORE_SCREENPLAY/src/test/java/com/automatizacion/steps/PetStoreSteps.java has changed.
+  Input property 'stableSources' file /home/ale/Desktop/semana5/repos/AUTO_API_PETSTORE_SCREENPLAY/src/test/java/com/automatizacion/tasks/ActualizarMascota.java has changed.
+  Input property 'stableSources' file /home/ale/Desktop/semana5/repos/AUTO_API_PETSTORE_SCREENPLAY/src/test/java/com/automatizacion/tasks/ConsultarMascota.java has changed.
+  and more...
+Compilation mode: in-process compilation
+Created classpath snapshot for incremental compilation in 0.18 secs.
+Compiling with toolchain '/usr/lib/jvm/java-21-openjdk'.
+Compiling with JDK Java compiler API.
+Incremental compilation of 4 classes completed in 1.459 secs.
+Class dependency analysis for incremental compilation took 0.044 secs.
+Resolve mutations for :processTestResources (Thread[#129,included builds,5,main]) started.
+:processTestResources (Thread[#129,included builds,5,main]) started.
+
+> Task :processTestResources UP-TO-DATE
+Caching disabled for task ':processTestResources' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':processTestResources' as it is up-to-date.
+Resolve mutations for :testClasses (Thread[#129,included builds,5,main]) started.
+:testClasses (Thread[#129,included builds,5,main]) started.
+
+> Task :testClasses
+Skipping task ':testClasses' as it has no actions.
+Resolve mutations for :test (Thread[#129,included builds,5,main]) started.
+:test (Thread[#129,included builds,5,main]) started.
+Gradle Test Executor 1 started executing tests.
+
+> Task :test
+Caching disabled for task ':test' because:
+  Build cache is disabled
+Task ':test' is not up-to-date because:
+  Task has failed previously.
+Starting process 'Gradle Test Executor 1'. Working directory: /home/ale/Desktop/semana5/repos/AUTO_API_PETSTORE_SCREENPLAY Command: /usr/lib/jvm/java-21-openjdk/bin/java -Dcucumber.filter.tags -Dorg.gradle.internal.worker.tmpdir=/home/ale/Desktop/semana5/repos/AUTO_API_PETSTORE_SCREENPLAY/build/tmp/test/work -Dserenity.outputDirectory=/home/ale/Desktop/semana5/repos/AUTO_API_PETSTORE_SCREENPLAY/target/site/serenity @/home/ale/.gradle/.tmp/gradle-worker-classpath17963097972034340001txt -Xmx512m -Dfile.encoding=UTF-8 -Duser.country=US -Duser.language=en -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 1'
+Successfully started process 'Gradle Test Executor 1'
+
+TestRunner STANDARD_ERROR
+    [Test worker] INFO  - 
+
+    -------------------------------------------------------------------------------------
+         _______. _______ .______       _______ .__   __.  __  .___________.____    ____ 
+        /       ||   ____||   _  \     |   ____||  \ |  | |  | |           |\   \  /   / 
+       |   (----`|  |__   |  |_)  |    |  |__   |   \|  | |  | `---|  |----` \   \/   /  
+        \   \    |   __|  |      /     |   __|  |  . `  | |  |     |  |       \_    _/   
+    .----)   |   |  |____ |  |\  \----.|  |____ |  |\   | |  |     |  |         |  |     
+    |_______/    |_______|| _| `._____||_______||__| \__| |__|     |__|         |__|    
+                                                                                     
+     News and tutorials at https://serenity-bdd.info                                     
+     Documentation at https://serenity-bdd.github.io                                     
+     Test Automation Training and Coaching: https://www.serenity-dojo.com                
+     Commercial Support: https://www.serenity-dojo.com/serenity-bdd-enterprise-support   
+     Join the Serenity Community on Gitter: https://gitter.im/serenity-bdd/serenity-core 
+    -------------------------------------------------------------------------------------
+
+    [Test worker] INFO  - Test Suite Started: Gestión de mascotas en PetStore
+    [Test worker] INFO  - Test Suite Started: Gestión de mascotas en PetStore
+
+TestRunner > Gestión de mascotas en PetStore.Ciclo de vida completo de una mascota STANDARD_OUT
+
+    @crud
+    Scenario: Ciclo de vida completo de una mascota                          [90m# src/test/resources/features/gestion_mascotas.feature:4[0m
+
+TestRunner > Gestión de mascotas en PetStore.Ciclo de vida completo de una mascota STANDARD_ERROR
+    [Test worker] INFO  - 
+      _____   ___   ___   _____     ___   _____     _     ___   _____   ___   ___  
+     |_   _| | __| / __| |_   _|   / __| |_   _|   /_\   | _ \ |_   _| | __| |   \ 
+       | |   | _|  \__ \   | |     \__ \   | |    / _ \  |   /   | |   | _|  | |) |
+       |_|   |___| |___/   |_|     |___/   |_|   /_/ \_\ |_|_\   |_|   |___| |___/ 
+
+    Ciclo de vida completo de una mascota(gestión-de-mascotas-en-petstore;ciclo-de-vida-completo-de-una-mascota)
+    --------------------------------------------------------------------------------
+
+TestRunner > Gestión de mascotas en PetStore.Ciclo de vida completo de una mascota STANDARD_OUT
+      [32mGiven [0m[32mque preparo los datos de una nueva mascota con nombre [0m[32m[1m"Firulais"[0m [90m# com.automatizacion.steps.PetStoreSteps.prepararDatosMascota(java.lang.String)[0m
+      [32mWhen [0m[32mregistro la mascota en el sistema[0m                                 [90m# com.automatizacion.steps.PetStoreSteps.registrarMascota()[0m
+      [32mThen [0m[32mla mascota es creada exitosamente con código [0m[32m[1m200[0m                  [90m# com.automatizacion.steps.PetStoreSteps.verificarCreacion(int)[0m
+      [32mWhen [0m[32mconsulto la información de la mascota registrada[0m                  [90m# com.automatizacion.steps.PetStoreSteps.consultarMascota()[0m
+      [32mThen [0m[32mlos datos de la mascota son correctos[0m                             [90m# com.automatizacion.steps.PetStoreSteps.verificarDatos()[0m
+      [32mWhen [0m[32mactualizo el nombre de la mascota a [0m[32m[1m"Rex"[0m                         [90m# com.automatizacion.steps.PetStoreSteps.actualizarMascota(java.lang.String)[0m
+      [32mThen [0m[32mla mascota es actualizada exitosamente con código [0m[32m[1m200[0m             [90m# com.automatizacion.steps.PetStoreSteps.verificarActualizacion(int)[0m
+      [32mWhen [0m[32melimino la mascota del sistema[0m                                    [90m# com.automatizacion.steps.PetStoreSteps.eliminarMascota()[0m
+      [32mThen [0m[32mla mascota ya no existe en el sistema[0m                             [90m# com.automatizacion.steps.PetStoreSteps.verificarEliminacion()[0m
+
+TestRunner > Gestión de mascotas en PetStore.Ciclo de vida completo de una mascota STANDARD_ERROR
+    [Test worker] INFO  - 
+      _____   ___   ___   _____     ___     _     ___   ___   ___   ___  
+     |_   _| | __| / __| |_   _|   | _ \   /_\   / __| / __| | __| |   \ 
+       | |   | _|  \__ \   | |     |  _/  / _ \  \__ \ \__ \ | _|  | |) |
+       |_|   |___| |___/   |_|     |_|   /_/ \_\ |___/ |___/ |___| |___/ 
+
+    Ciclo de vida completo de una mascota
+    ----------------------------------------------------------------------
+
+Gradle Test Executor 1 finished executing tests.
+
+> Task :test
+Finished generating test XML results (0.021 secs) into: /home/ale/Desktop/semana5/repos/AUTO_API_PETSTORE_SCREENPLAY/build/test-results/test
+Generating HTML test report...
+Finished generating test html results (0.055 secs) into: /home/ale/Desktop/semana5/repos/AUTO_API_PETSTORE_SCREENPLAY/build/reports/tests/test
+Resolve mutations for :aggregate (Thread[#129,included builds,5,main]) started.
+:aggregate (Thread[#129,included builds,5,main]) started.
+
+> Task :aggregate
+Caching disabled for task ':aggregate' because:
+  Build cache is disabled
+Task ':aggregate' is not up-to-date because:
+  Task has not declared any outputs despite executing actions.
+Generating Serenity Reports
+  - Main report: file:///home/ale/Desktop/semana5/repos/AUTO_API_PETSTORE_SCREENPLAY/target/site/serenity/index.html
+      - Test Root: null
+      - Requirements base directory: null
+GENERATING REPORTS USING 16 THREADS
+GENERATING SUMMARY REPORTS...
+GENERATING REQUIREMENTS REPORTS...
+GENERATING RESULT REPORTS...
+GENERATING ERROR REPORTS...
+Test results for 4 tests generated in 3.7 secs in directory: file:/home/ale/Desktop/semana5/repos/AUTO_API_PETSTORE_SCREENPLAY/target/site/serenity/
+------------------------------------------------
+| SERENITY TESTS:               | SUCCESS
+------------------------------------------------
+| Test scenarios executed       | 4
+| Total Test cases executed     | 4
+| Tests passed                  | 4
+| Tests failed                  | 0
+| Tests with errors             | 0
+| Tests compromised             | 0
+| Tests aborted                 | 0
+| Tests pending                 | 0
+| Tests ignored/skipped         | 0
+------------------------------- | --------------
+| Total Duration| 12s 520ms
+| Fastest test took| 1s 017ms
+| Slowest test took| 5s 557ms
+------------------------------------------------
+
+SERENITY REPORTS
+  - Full Report: file:///home/ale/Desktop/semana5/repos/AUTO_API_PETSTORE_SCREENPLAY/target/site/serenity/index.html
+
+[Incubating] Problems report is available at: file:///home/ale/Desktop/semana5/repos/AUTO_API_PETSTORE_SCREENPLAY/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 29s
+4 actionable tasks: 3 executed, 1 up-to-date
